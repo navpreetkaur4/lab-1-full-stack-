@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #000;
+}
+
+.navbar {
+  text-align: left;
+  padding: 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #5a2ca0; /* purple-ish */
+}
+
+.header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.logo {
+  height: 120px;
+  margin-bottom: 10px;
+}
+
+main {
+  width: 80%;
+  margin: auto;
+}
+
+.department {
+  margin: 20px 0;
+}
+
+.employee-box {
+  border: 1px solid green;
+  padding: 10px;
+  border-radius: 3px;
+  margin-top: 5px;
+}
